@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picket privacy policy</title>
+<style>
+  body { max-width: 40em; margin: 2em auto; padding: 0 1em; font: 1rem/1.5 system-ui, sans-serif; color: #222; background: #fff; }
+  h1, h2 { line-height: 1.2; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: .4em .6em; border-bottom: 1px solid #ddd; }
+  @media (prefers-color-scheme: dark) { body { color: #ddd; background: #111; } th, td { border-color: #333; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<h1>Picket privacy policy</h1>
+<p>Effective 1 December 2026. This policy covers the Picket app published on Google Play (package <code>app.picket.play</code>).</p>
+
+<h2>In short</h2>
+<ul>
+  <li>Picket has no servers, no account and no analytics. It doesn't know who you are.</li>
+  <li>What you watch, your library, your watchlist, your ratings and your taste profile stay on your phone.</li>
+  <li>The app talks to Kodi on your TV over your home network, and to two public film databases for titles and scores. Nothing else.</li>
+</ul>
+
+<h2>What the app sends, and to whom</h2>
+<table>
+<tr><th>Who</th><th>What they receive</th><th>When</th></tr>
+<tr><td>Kodi on your TV (your home network)</td><td>Remote-control commands, searches of your Kodi library, and the Kodi username and password you entered when pairing.</td><td>While you use the app with a paired TV.</td></tr>
+<tr><td>Your TV's Android TV remote service (your home network)</td><td>Key presses, power and wake commands, and a certificate the app makes for pairing.</td><td>When you pair the TV remote and use it.</td></tr>
+<tr><td><a href="https://www.themoviedb.org">TMDB</a></td><td>The words you type in search, or filters made from them (such as a genre and a decade); one title's TMDB id or its name and year at a time, to show its page, its seasons or titles like it; and poster and still images by their id.</td><td>When you search, open a title, or use Home, Pick for me or More like this.</td></tr>
+<tr><td><a href="https://mdblist.com">MDBList</a></td><td>One title's TMDB id at a time, and the id of a public list, with the API key you entered yourself.</td><td>Only if you add your own MDBList key under You › MDBList scores.</td></tr>
+<tr><td>Add-on sites you name</td><td>A request for the page or file at the address you typed.</td><td>Only when you use Add from a link in the add-on manager, with an address you chose.</td></tr>
+</table>
+<p>Like every request on the internet, these carry your phone's IP address to the site that answers. TMDB's and MDBList's own privacy policies apply to what they do with requests. The app never sends your library, your viewing history, your ratings, your taste profile, or anything that names you.</p>
+
+<h2>On-phone AI</h2>
+<p>Ask, recaps, voice search and "what did I miss" run on your phone with Gemini Nano and Google's on-device speech recognition, when your phone has them. Your question, the subtitles of what's playing and your viewing history are processed on the phone and leave it only as the TMDB searches described above. The app has no AI servers of its own.</p>
+<p>Each AI answer has a "Report this answer" action. It opens a new GitHub issue in your browser, prefilled with the answer and the app's short AI diagnostic log, which you can read and edit before you submit it. Nothing is sent unless you submit the issue, and the issue is public.</p>
+
+<h2>Microphone</h2>
+<p>The app asks for the microphone only when you tap the microphone button, to hear one question or search. Speech is recognised on the phone. No audio is stored or sent anywhere.</p>
+
+<h2>Camera</h2>
+<p>Scanning a shared list's QR code uses Google Play services' code scanner, which draws its own camera view. The app has no camera permission and never sees the camera image.</p>
+
+<h2>What is stored on your phone</h2>
+<ul>
+  <li>Your Kodi connection, with its password encrypted by Android's keystore.</li>
+  <li>Your Kodi library's titles and your watched history, read from Kodi.</li>
+  <li>Your watchlist, ratings, play log and the taste profile built from them, and any history you import from Netflix or Letterboxd.</li>
+  <li>Your MDBList key, if you add one, in Android's encrypted storage.</li>
+  <li>Settings, and a short diagnostic log of the AI panels.</li>
+</ul>
+<p>The app is excluded from Android backups and device-to-device transfers. Data leaves the phone only in an export you make yourself (taste export, or the shared list's QR code) and goes where you send it. Uninstalling the app deletes everything it stored.</p>
+
+<h2>Children</h2>
+<p>Picket isn't directed at children and collects no personal information from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears here with a new effective date. The app's About screen links to this page.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: open an issue at <a href="https://github.com/BrickGoat/picket-privacy/issues">github.com/BrickGoat/picket-privacy/issues</a>.</p>
+</body>
+</html>
